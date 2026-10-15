@@ -9,6 +9,7 @@
     "url": "https://buddy.works"
   },
   "homepage": "https://buddy.works",
+  "repository": "https://github.com/buddy/cursor-plugin",
   "license": "MIT",
   "keywords": [
     "buddy",

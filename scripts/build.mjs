@@ -60,6 +60,7 @@ function pluginManifest(region) {
     description: `${description}. For workspaces in the ${region.label} region (${region.app}).`,
     author,
     homepage: "https://buddy.works",
+    repository: "https://github.com/buddy/cursor-plugin",
     license: pkg.license,
     keywords: [...keywords, region.label.toLowerCase()],
     logo: "assets/logo.svg",
