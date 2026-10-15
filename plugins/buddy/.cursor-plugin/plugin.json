@@ -1,0 +1,26 @@
+{
+  "name": "buddy",
+  "displayName": "Buddy",
+  "version": "0.1.0",
+  "description": "Run and debug Buddy pipelines, read run logs, create pipelines and preview branches in Buddy sandboxes, without leaving Cursor. For workspaces in the US region (app.buddy.works).",
+  "author": {
+    "name": "Buddy",
+    "email": "support@buddy.works",
+    "url": "https://buddy.works"
+  },
+  "homepage": "https://buddy.works",
+  "license": "MIT",
+  "keywords": [
+    "buddy",
+    "mcp",
+    "ci/cd",
+    "continuous integration",
+    "deployment",
+    "pipelines",
+    "sandboxes",
+    "devops",
+    "us"
+  ],
+  "logo": "assets/logo.svg",
+  "primaryColor": "#1A86FD"
+}

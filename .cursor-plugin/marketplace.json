@@ -1,0 +1,29 @@
+{
+  "name": "buddy",
+  "owner": {
+    "name": "Buddy",
+    "email": "support@buddy.works",
+    "url": "https://buddy.works"
+  },
+  "metadata": {
+    "description": "Buddy plugins for Cursor, one per Buddy region",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "buddy",
+      "source": "./plugins/buddy",
+      "description": "Buddy for workspaces in the US region (app.buddy.works)"
+    },
+    {
+      "name": "buddy-eu",
+      "source": "./plugins/buddy-eu",
+      "description": "Buddy for workspaces in the EU region (eu.buddy.works)"
+    },
+    {
+      "name": "buddy-asia",
+      "source": "./plugins/buddy-asia",
+      "description": "Buddy for workspaces in the Asia region (asia.buddy.works)"
+    }
+  ]
+}
